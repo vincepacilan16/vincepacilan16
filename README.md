@@ -1,8 +1,8 @@
 ## 💫 About Me
 
-Hi there! 👋 I'm **Vince**, a Quality Assurance (QA) & Software Development enthusiast. 
+Hi there! 👋 I'm **Vince**, a Quality Assurance (QA) & Test Automation enthusiast passionate about breaking things so users don't have to.
 
-- 🆕 **Fresh Start:** This is my new GitHub account—currently migrating projects and setting up my workspace!
-- 🌱 **Currently Learning:** TypeScript, Playwright, and automated testing workflows.
-- 💻 **Focus Areas:** Manual & Automated QA, End-to-End (E2E) Testing, and Full-Stack Web/Mobile Development.
-- 🛠️ **Tech & Tools:** TypeScript, Playwright, Laravel, React Native, Tailwind CSS, Jira, and BrowserStack.
+- 🆕 **Fresh Start:** This is my new GitHub account—actively setting up my workspace and pushing new test automation projects here!
+- 🤖 **QA Automation:** Building end-to-end (E2E) and regression test suites with **TypeScript** and **Playwright**.
+- 🔍 **Manual & API QA:** Experienced in test case authoring, API response inspection (DevTools), cross-browser testing, and defect tracking.
+- 🛠️ **QA Stack & Tools:** TypeScript, Playwright, BrowserStack, Jira, Plane, Chrome DevTools, and Google Sheets API.
