@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hey there, I'm Vince! 👋
-### Quality Assurance (QA) & Test Automation Engineer
+### Quality Assurance (QA) & Test Automation Tester
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/)
